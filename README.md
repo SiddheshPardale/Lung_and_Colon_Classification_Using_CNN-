@@ -1,2 +1,3 @@
-# Lung_and_Colon_Classification_Using_CNN-
-CNN-based deep learning model for classifying lung and colon histopathological images into five categories using TensorFlow and Keras.
+<!-- 1. Step -> Activate the Virtual Environment to run all the files present inside this folder or project   -->
+<!-- PS C:\Users\DELL\Desktop\Main Projects\lung_tumor_classification_project>                                           .\LCenv\Scripts\activate  -->
+
