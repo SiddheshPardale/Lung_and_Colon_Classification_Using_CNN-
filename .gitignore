@@ -1,0 +1,20 @@
+# Python virtual environment
+LCenv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Dataset
+data/
+
+# Trained model files
+*.h5
+*.keras
+*.ckpt
+
+# IDE
+.vscode/
+.idea/
